@@ -1,0 +1,137 @@
+# KEBIJAKAN PRIVASI MONEY MANAGER
+
+**Terakhir diperbarui: [21-08-2025]**
+
+## 1. PENDAHULUAN
+
+Money Manager ("kami selaku pengembang", "aplikasi money manager") menghormati privasi Anda dan berkomitmen untuk melindungi data pribadi Anda. Kebijakan Privasi ini menjelaskan bagaimana kami mengumpulkan, menggunakan, dan melindungi informasi Anda saat menggunakan aplikasi Money Manager.
+
+## 2. INFORMASI YANG KAMI KUMPULKAN
+
+### 2.1 Informasi Akun
+- **Email**: Untuk membuat dan mengelola akun Anda
+- **Nama lengkap**: Untuk personalisasi aplikasi
+- **Foto profil**: Jika Anda login menggunakan Google Sign-In
+- **ID pengguna unik**: Yang dibuat secara otomatis oleh sistem
+
+### 2.2 Data Finansial
+- **Transaksi keuangan**: Catatan pemasukan dan pengeluaran yang Anda input
+- **Kategori transaksi**: Klasifikasi pengeluaran dan pemasukan
+- **Jumlah dan tanggal transaksi**: Detail finansial yang Anda catat
+- **Catatan transaksi**: Deskripsi tambahan yang Anda berikan
+
+### 2.3 Data Teknis
+- **Informasi perangkat**: Untuk optimalisasi aplikasi
+- **Log aktivitas**: Untuk debugging dan peningkatan layanan
+- **Preferensi aplikasi**: Pengaturan tema dan preferensi lainnya
+
+## 3. BAGAIMANA KAMI MENGGUNAKAN INFORMASI ANDA
+
+### 3.1 Tujuan Penggunaan
+- Menyediakan layanan manajemen keuangan pribadi
+- Sinkronisasi data antar perangkat
+- Backup dan restore data Anda
+- Personalisasi pengalaman aplikasi
+- Perbaikan dan pengembangan fitur aplikasi
+
+### 3.2 Dasar Hukum
+- **Persetujuan**: Anda memberikan persetujuan saat mendaftar
+- **Kepentingan yang sah**: Untuk menyediakan layanan yang Anda minta
+- **Pemenuhan kontrak**: Untuk memberikan layanan sesuai yang dijanjikan
+
+## 4. BERBAGI INFORMASI
+
+### 4.1 Kami TIDAK Membagikan Data Anda Kepada:
+- Pihak ketiga untuk tujuan pemasaran
+- Broker data atau agregator
+- Advertiser atau platform iklan
+- Entitas komersial lainnya
+
+### 4.2 Pengecualian Berbagi Data:
+- **Penyedia layanan teknis**: Supabase (untuk database cloud)
+- **Google**: Jika Anda menggunakan Google Sign-In
+- **Otoritas hukum**: Jika diwajibkan oleh hukum yang berlaku
+
+## 5. KEAMANAN DATA
+
+### 5.1 Langkah-langkah Keamanan:
+- **Enkripsi data**: Semua data ditransmisikan dengan enkripsi SSL/TLS
+- **Autentikasi aman**: Sistem login dengan verifikasi email
+- **Backup terenkripsi**: Data backup dilindungi dengan enkripsi
+- **Akses terbatas**: Hanya Anda yang dapat mengakses data finansial Anda
+
+### 5.2 Penyimpanan Data:
+- Data disimpan di server Supabase yang aman
+- Backup lokal disimpan di perangkat Anda
+- Data dihapus otomatis jika Anda menghapus akun
+
+## 6. HAK-HAK ANDA
+
+### 6.1 Anda Memiliki Hak Untuk:
+- **Mengakses data**: Melihat semua data yang kami simpan tentang Anda
+- **Mengoreksi data**: Memperbarui informasi yang tidak akurat
+- **Menghapus data**: Menghapus akun dan semua data terkait
+- **Portabilitas data**: Mengekspor data Anda dalam format yang dapat dibaca
+- **Menolak pemrosesan**: Membatasi penggunaan data tertentu
+
+### 6.2 Cara Menggunakan Hak Anda:
+- Melalui menu "Profil" di aplikasi
+- Dengan menghubungi kami di email yang tercantum di bawah
+- Fitur "Hapus Akun" untuk penghapusan data permanen
+
+## 7. RETENSI DATA
+
+### 7.1 Durasi Penyimpanan:
+- **Data aktif**: Selama akun Anda aktif
+- **Data backup**: Hingga 30 hari setelah penghapusan akun
+- **Log sistem**: Maksimal 90 hari untuk tujuan teknis
+
+### 7.2 Penghapusan Data:
+- Data dihapus permanen saat Anda menghapus akun
+- Tidak ada pemulihan data setelah penghapusan akun
+- Data backup lokal dapat dihapus melalui pengaturan aplikasi
+
+## 8. TRANSFER DATA INTERNASIONAL
+
+Data Anda mungkin diproses di server yang berlokasi di luar negeri (melalui Supabase). Kami memastikan bahwa transfer data dilakukan sesuai dengan standar keamanan internasional dan peraturan perlindungan data yang berlaku.
+
+## 9. PERUBAHAN PADA ANAK-ANAK
+
+Aplikasi ini tidak ditujukan untuk anak-anak di bawah 13 tahun. Kami tidak secara sengaja mengumpulkan informasi pribadi dari anak-anak di bawah 13 tahun. Jika Anda adalah orang tua dan mengetahui bahwa anak Anda memberikan informasi pribadi kepada kami, silakan hubungi kami.
+
+## 10. PERUBAHAN KEBIJAKAN PRIVASI
+
+### 10.1 Pemberitahuan Perubahan:
+- Kami akan memberitahu Anda tentang perubahan material melalui:
+  - Notifikasi dalam aplikasi
+  - Email ke alamat terdaftar
+  - Update di halaman kebijakan privasi
+
+### 10.2 Persetujuan Perubahan:
+- Penggunaan aplikasi setelah perubahan berarti Anda menyetujui kebijakan baru
+- Untuk perubahan material, kami akan meminta persetujuan eksplisit
+
+## 11. KONTAK KAMI
+
+Jika Anda memiliki pertanyaan, kekhawatiran, atau permintaan terkait kebijakan privasi ini, silakan hubungi kami:
+
+- **Email**: [your-email@example.com]
+- **Developer**: Erelbe.Dev
+- **Alamat**: [Alamat lengkap jika diperlukan]
+
+## 12. YURISDIKSI
+
+Kebijakan Privasi ini diatur oleh hukum Republik Indonesia. Setiap sengketa yang timbul akan diselesaikan melalui pengadilan yang berwenang di Indonesia.
+
+## 13. PERSETUJUAN
+
+Dengan menggunakan aplikasi Money Manager, Anda menyatakan bahwa:
+- Anda telah membaca dan memahami Kebijakan Privasi ini
+- Anda menyetujui pengumpulan dan penggunaan informasi sesuai dengan kebijakan ini
+- Anda berusia minimal 18 tahun atau memiliki izin dari orang tua/wali
+
+---
+
+**Kebijakan Privasi ini efektif mulai tanggal [Tanggal] dan berlaku untuk semua pengguna aplikasi Money Manager.**
+
+*Dokumen ini dibuat khusus untuk aplikasi Money Manager berdasarkan fitur dan teknologi yang digunakan.*
